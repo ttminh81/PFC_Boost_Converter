@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "PFC")(type "KiCad")(uri "/home/pc/My_WS/Study/PFC_Boost_Converter/PFC_Convert_Kicad_Footprint/PFC.pretty")(options "")(descr ""))
+)
